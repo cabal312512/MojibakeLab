@@ -1,3 +1,9 @@
+<div align="center">
+  <img src=".github/ai-slop-banner.svg" alt="THIS IS AI SLOP — Built largely or entirely by AI" width="780">
+</div>
+
+---
+
 # Mojibake Lab · 乱码尸检室
 
 **Encoding went wrong. Find out where.**
